@@ -59,7 +59,7 @@ GET	/cases	Get all cases	Public
 POST	/cases/addCase	Create new case	Public
 PATCH	/cases/update/:id	Update case by ID	Staff
 
-
+📷 Postman API Testing
 
 ### Add User
 ![Add User](./media/add_user.png)
